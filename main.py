@@ -1,0 +1,1 @@
+open('/output/entry.txt','w',encoding='utf-8').write("print((lambda d:'\\n'.join([f'{d:%B %Y}'.center(20),'Mo Tu We Th Fr Sa Su']+[' '.join(f'[{x}]' if x==d.day else f'{x:2}' if x else '  ' for x in w) for w in __import__('calendar').monthcalendar(d.year,d.month)]))(__import__('datetime').date.today()))\n")
